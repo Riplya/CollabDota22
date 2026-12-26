@@ -333,7 +333,7 @@
       e.preventDefault();
       document.getElementById('attr').scrollIntoView({ behavior: 'smooth' });
     });
-[12/19/2026 8:47 PM] Bruh Нікіта: document.querySelectorAll('.attr').forEach(btn => {
+document.querySelectorAll('.attr').forEach(btn => {
       btn.addEventListener('click', () => {
         const target = document.getElementById(btn.dataset.attr);
         if (target) target.scrollIntoView({ behavior: 'smooth' });
